@@ -89,7 +89,7 @@ python bot.py
 |----------------------------|----------|-----------------------------------------------------------|
 | `BOT_TOKEN`                 | ✅       | Telegram bot token from [@BotFather](https://t.me/BotFather) |
 | `GROQ_API_KEY`               | ✅       | API key from [console.groq.com](https://console.groq.com/keys) |
-| `GROQ_MODEL`                 | ❌       | Groq model name (default: `llama-3.3-70b-versatile`)    |
+| `GROQ_MODEL`                 | ❌       | Groq model name (default: `openai/gpt-oss-120b`)    |
 | `AI_TEMPERATURE`             | ❌       | Sampling temperature (default: `0.7`)                     |
 | `AI_MAX_TOKENS`              | ❌       | Max tokens per AI response (default: `1024`)             |
 | `AI_TIMEOUT_SECONDS`         | ❌       | HTTP timeout for AI requests (default: `30`)               |

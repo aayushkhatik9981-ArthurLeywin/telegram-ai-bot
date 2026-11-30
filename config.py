@@ -41,7 +41,7 @@ GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "")
 # AI configuration
 # ---------------------------------------------------------------------------
 GROQ_API_URL: str = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL: str = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 AI_TEMPERATURE: float = float(os.getenv("AI_TEMPERATURE", "0.7"))
 AI_MAX_TOKENS: int = int(os.getenv("AI_MAX_TOKENS", "1024"))
 AI_TIMEOUT_SECONDS: int = int(os.getenv("AI_TIMEOUT_SECONDS", "30"))
